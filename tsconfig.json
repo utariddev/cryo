@@ -1,10 +1,36 @@
+//{
+//  "compilerOptions": {
+//    "target": "es2020",
+//    "module": "commonjs",
+//    "moduleResolution": "node",
+//    "rootDir": "./src",
+//    "outDir": "./dist",
+//    "esModuleInterop": true,
+//    "forceConsistentCasingInFileNames": true,
+//    "skipLibCheck": true,
+//    "strict": true,
+//    "noImplicitAny": true
+//  },
+//  "include": [
+//    "src/**/*"
+//  ],
+//  "exclude": [
+//    "node_modules",
+//    "dist"
+//  ]
+//}
+
 {
   "compilerOptions": {
-    "target": "es2016",
+    "target": "es2020",
     "module": "commonjs",
     "esModuleInterop": true,
+    "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "strict": true,
-    "skipLibCheck": true
-  }
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
 }
